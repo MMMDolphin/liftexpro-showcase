@@ -67,7 +67,8 @@ One breakdown: description, elevator, GPS radius, materials and minimum on-site 
 ![Maintenance contracts with the invoicing button](screenshots/maintenance-contracts.webp)
 Maintenance contracts with the monthly fee and the button that generates invoices.
 
-![Tasks on the phone](screenshots/mobile-tasks.webp)
+<img src="screenshots/mobile-tasks.webp" alt="Tasks on the phone" width="300">
+
 The same task board on a phone.
 
 ## About
